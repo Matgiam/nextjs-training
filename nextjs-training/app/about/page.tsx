@@ -1,5 +1,5 @@
-export default function Page(){
-    return(
-        <div>about</div>
-    )
+"use client";
+export default function Page() {
+	console.log("client or server ? ");
+	return <div>about</div>;
 }
